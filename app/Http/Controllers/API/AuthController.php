@@ -84,7 +84,7 @@ class AuthController extends Controller
                 'mariusmacovei2907@gmail.com',       // 09.11.2026 - 30.04.2026
                 'pisarenconicoleta@gmail.com',       // 23.11.2026 - 30.04.2026
                 'cebanuoctavian500@gmail.com',       // 23.11.2026 - 30.04.2026
-
+                'simacristina116@gmail.com',         // 05.12.2026 - 30.04.2026  
                 
 
                 'student1@gmail.com',
@@ -198,7 +198,8 @@ class AuthController extends Controller
                 'anastasiarata11@gmail.com',         // 09.11.2026 - 30.04.2026
                 'mariusmacovei2907@gmail.com',       // 09.11.2026 - 30.04.2026  
                 'pisarenconicoleta@gmail.com',       // 23.11.2026 - 30.04.2026
-                'cebanuoctavian500@gmail.com',       // 23.11.2026 - 30.04.2026                              
+                'cebanuoctavian500@gmail.com',       // 23.11.2026 - 30.04.2026   
+                'simacristina116@gmail.com',         // 05.12.2026 - 30.04.2026                             
 
                 'student1@gmail.com',
                 'teacher1@gmail.com',
