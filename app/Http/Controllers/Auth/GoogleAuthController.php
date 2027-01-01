@@ -83,7 +83,9 @@ class GoogleAuthController extends Controller
             'jalalamiruddin797@gmail.com',       // 28.12.2026 - 30.04.2026
             'Jalalamiruddin797@gmail.com',       // 28.12.2026 - 30.04.2026
             'constandoglo.den@gmail.com',        // 28.12.2026 - 30.04.2026   
-            'ameliaoberst@gmail.com',            // 01.01.2027 - 30.04.2027           
+            'ameliaoberst@gmail.com',            // 01.01.2027 - 30.04.2027    
+            'cernavca.margarita1@gmail.com',     // 01.01.2027 - 30.04.2027  
+            'ungureanu.ana.studii2020@gmail.com', // 01.01.2027 - 30.04.2027   
             
             'student1@gmail.com',
             'teacher1@gmail.com',
